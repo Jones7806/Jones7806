@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Jones7806
 
-<!--
-**Jones7806/Jones7806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · Tinkering with Linux
 
-Here are some ideas to get you started:
+> Hey folks 🎯 Software engineer • Ruby • native Latvian, learning Estonian • martial arts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Kotlin & Android` · `TypeScript, React & Node.js` · `Python & pandas` · `SQL & PostgreSQL` · `TypeScript & Next.js` · `Java & Kotlin`
+
+### Quick intro
+
+- 🌱 Learning English and French
+- ⚡ Into mechanical keyboards and fantasy books
+
+### What I'm up to
+
+- 🧪 Exploring databases
+- 📚 Learning C and Python
